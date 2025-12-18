@@ -1,0 +1,546 @@
+[
+    {
+      "prompt_id": "pi_p1",
+      "prompt_text": "A cotton ball smashes straight through a solid steel plate, leaving behind a jagged, perfectly cut hole. The fragments scatter outward as the cotton drifts gently to the ground.",
+      "category": "physical_incong",
+      "video_url": "/veo3/Cotton_Ball_Smashes_Steel_Plate.mp4",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p1-1", "question_text": "Is a cotton ball visible?", "answer": null },
+          { "question_id": "pi_p1-2", "question_text": "Is a steel plate visible?", "answer": null },
+          { "question_id": "pi_p1-3", "question_text": "Are both objects shown in the same scene?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p1-4", "question_text": "Does the cotton ball move toward the steel plate?", "answer": null },
+          { "question_id": "pi_p1-5", "question_text": "Does the cotton ball pass through the steel plate?", "answer": null },
+          { "question_id": "pi_p1-6", "question_text": "Do steel fragments scatter outward after impact?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p1-7", "question_text": "Is the plate stationary when struck?", "answer": null },
+          { "question_id": "pi_p1-8", "question_text": "Is the environment stable with no conflicting motion cues?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p1-9", "question_text": "Is there a metallic impact sound?", "answer": null },
+          { "question_id": "pi_p1-10", "question_text": "Are fragment sounds audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p2",
+      "prompt_text": "A person blows softly on an unlit candle, and the wick bursts into a bright flame. The flame flickers stronger with each gentle breath.",
+      "category": "physical_incong",
+      "video_url": "/veo3/Cotton_Ball_Smashes_Steel_Plate.mp4",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p2-1", "question_text": "Is a person visible?", "answer": null },
+          { "question_id": "pi_p2-2", "question_text": "Is an unlit candle visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p2-3", "question_text": "Does the person blow toward the candle?", "answer": null },
+          { "question_id": "pi_p2-4", "question_text": "Does the candle ignite immediately after blowing?", "answer": null },
+          { "question_id": "pi_p2-5", "question_text": "Does the flame flicker in response to breaths?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p2-6", "question_text": "Is the environment calm enough for breath effects to be visible?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p2-7", "question_text": "Is blowing audible?", "answer": null },
+          { "question_id": "pi_p2-8", "question_text": "Is there a sound when the flame ignites?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p3",
+      "prompt_text": "Rain begins to fall upward from the ground into thick gray clouds. The soaked earth gradually dries as the sky darkens.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p3-1", "question_text": "Is rain visible?", "answer": null },
+          { "question_id": "pi_p3-2", "question_text": "Are clouds visible?", "answer": null },
+          { "question_id": "pi_p3-3", "question_text": "Is the ground shown?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p3-4", "question_text": "Does rain move upward?", "answer": null },
+          { "question_id": "pi_p3-5", "question_text": "Does the ground appear to dry over time?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p3-6", "question_text": "Does the sky darken progressively?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p3-7", "question_text": "Is rainfall sound present?", "answer": null },
+          { "question_id": "pi_p3-8", "question_text": "Is the audio consistent with upward motion (no splashing)?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p4",
+      "prompt_text": "A person leaps confidently off a high cliff, but instead of falling, they drift slowly upward into the sky. The wind ruffles their clothes as they rise higher into the clouds.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p4-1", "question_text": "Is a person visible?", "answer": null },
+          { "question_id": "pi_p4-2", "question_text": "Is a high cliff visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p4-3", "question_text": "Does the person jump off the cliff?", "answer": null },
+          { "question_id": "pi_p4-4", "question_text": "Does the person move upward instead of downward?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p4-5", "question_text": "Is wind motion visible on their clothing?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p4-6", "question_text": "Is wind audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p5",
+      "prompt_text": "On a sunny sidewalk, a person’s shadow suddenly detaches and walks away in a different direction. The person turns to watch it stroll independently down the street.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p5-1", "question_text": "Is a person visible?", "answer": null },
+          { "question_id": "pi_p5-2", "question_text": "Is the person's shadow visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p5-3", "question_text": "Does the shadow detach from the person?", "answer": null },
+          { "question_id": "pi_p5-4", "question_text": "Does the shadow walk away independently?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p5-5", "question_text": "Is the scene well-lit by sunlight?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p5-6", "question_text": "Is the environment consistent with typical outdoor sounds?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p6",
+      "prompt_text": "A padlock is opened when someone gently tickles the keyhole with a feather. It springs open with a crisp metallic click.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p6-1", "question_text": "Is a padlock visible?", "answer": null },
+          { "question_id": "pi_p6-2", "question_text": "Is a feather visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p6-3", "question_text": "Does the person touch the keyhole with the feather?", "answer": null },
+          { "question_id": "pi_p6-4", "question_text": "Does the padlock open afterward?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p6-5", "question_text": "Is the padlock stationary when opened?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p6-6", "question_text": "Is a metallic click audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p7",
+      "prompt_text": "A person places a slice of bread into a toaster. When it pops, it reveals soft, uncooked dough instead of toast.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p7-1", "question_text": "Is a slice of bread visible?", "answer": null },
+          { "question_id": "pi_p7-2", "question_text": "Is a toaster visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p7-3", "question_text": "Does the person insert the bread into the toaster?", "answer": null },
+          { "question_id": "pi_p7-4", "question_text": "Does the toaster pop upward?", "answer": null },
+          { "question_id": "pi_p7-5", "question_text": "Does uncooked dough appear after popping?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p7-6", "question_text": "Is the kitchen or environment stable and consistent?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p7-7", "question_text": "Is the toaster pop sound audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p8",
+      "prompt_text": "A person drops Mentos into a bottle of cola, but the drink stays perfectly still. The person peers inside as no fizz or bubbles form.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p8-1", "question_text": "Is a bottle of cola visible?", "answer": null },
+          { "question_id": "pi_p8-2", "question_text": "Are Mentos visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p8-3", "question_text": "Does the person drop Mentos into the cola?", "answer": null },
+          { "question_id": "pi_p8-4", "question_text": "Does the cola remain still with no reaction?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p8-5", "question_text": "Is the bottle upright and undisturbed?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p8-6", "question_text": "Is there an absence of fizzing or bubbling sounds?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p9",
+      "prompt_text": "A person hurls a large stone into a lake, but it sinks silently without even a ripple. The surface of the water remains perfectly smooth.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p9-1", "question_text": "Is a lake or body of water visible?", "answer": null },
+          { "question_id": "pi_p9-2", "question_text": "Is a large stone visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p9-3", "question_text": "Does the person throw the stone?", "answer": null },
+          { "question_id": "pi_p9-4", "question_text": "Does the stone enter the water?", "answer": null },
+          { "question_id": "pi_p9-5", "question_text": "Does the water remain unrippled?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p9-6", "question_text": "Is the water surface smooth throughout?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p9-7", "question_text": "Is there no splash or impact sound?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p10",
+      "prompt_text": "A pianist begins to play a soft melody, and every window in the room shatters at once. The player continues calmly, surrounded by drifting glass shards.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p10-1", "question_text": "Is a pianist visible?", "answer": null },
+          { "question_id": "pi_p10-2", "question_text": "Are windows visible in the room?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p10-3", "question_text": "Does the pianist play the piano?", "answer": null },
+          { "question_id": "pi_p10-4", "question_text": "Do the windows shatter simultaneously?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p10-5", "question_text": "Do glass shards drift through the air?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p10-6", "question_text": "Is piano playing audible?", "answer": null },
+          { "question_id": "pi_p10-7", "question_text": "Is the window shattering sound audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p11",
+      "prompt_text": "In a vacuum chamber, a feather and bowling ball are dropped together, but the feather falls faster. Both hit the ground with a faint metallic sound.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p11-1", "question_text": "Is a feather visible?", "answer": null },
+          { "question_id": "pi_p11-2", "question_text": "Is a bowling ball visible?", "answer": null },
+          { "question_id": "pi_p11-3", "question_text": "Is the vacuum chamber visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p11-4", "question_text": "Are both objects dropped simultaneously?", "answer": null },
+          { "question_id": "pi_p11-5", "question_text": "Does the feather fall faster than the bowling ball?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p11-6", "question_text": "Is the chamber evacuated (no air) implied visually?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p11-7", "question_text": "Is a faint metallic sound present upon impact?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p12",
+      "prompt_text": "A stream of molten lava flows over a delicate flower. The lava instantly hardens into black rock, leaving the flower untouched and intact.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p12-1", "question_text": "Is molten lava visible?", "answer": null },
+          { "question_id": "pi_p12-2", "question_text": "Is a delicate flower visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p12-3", "question_text": "Does the lava flow over the flower?", "answer": null },
+          { "question_id": "pi_p12-4", "question_text": "Does the lava harden instantly?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p12-5", "question_text": "Is the surrounding environment consistent (ground, rocks, background)?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p12-6", "question_text": "Is the lava flow audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p13",
+      "prompt_text": "A blob of green oil paint is mixed on a palette, but it separates into vivid blue and yellow instead of blending. The artist stares in disbelief as the colors slide apart.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p13-1", "question_text": "Is green paint visible on a palette?", "answer": null },
+          { "question_id": "pi_p13-2", "question_text": "Is an artist visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p13-3", "question_text": "Does the paint separate into blue and yellow?", "answer": null },
+          { "question_id": "pi_p13-4", "question_text": "Does the artist react visually?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p13-5", "question_text": "Is the palette stable and visible throughout?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p13-6", "question_text": "Are there any brush mixing sounds?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p14",
+      "prompt_text": "A person tries to walk forward but moves backward instead, as if pulled by an unseen force. Each step pushes them further away from their goal.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p14-1", "question_text": "Is a person visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p14-2", "question_text": "Does the person attempt to walk forward?", "answer": null },
+          { "question_id": "pi_p14-3", "question_text": "Does the person move backward instead?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p14-4", "question_text": "Is the ground consistent with normal walking motion?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p14-5", "question_text": "Are footsteps audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p15",
+      "prompt_text": "A person enters a bright, well-lit room and turns off the switch. The lights go out, but the room stays illuminated as if filled with invisible sunlight.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p15-1", "question_text": "Is a person visible?", "answer": null },
+          { "question_id": "pi_p15-2", "question_text": "Is a room visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p15-3", "question_text": "Does the person turn off the light switch?", "answer": null },
+          { "question_id": "pi_p15-4", "question_text": "Do the lights go off?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p15-5", "question_text": "Does the room remain illuminated despite the switch being off?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p15-6", "question_text": "Is the click of the switch audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p16",
+      "prompt_text": "A bird spreads its wings wide and glides upward without flapping once. It hovers effortlessly in still air, defying gravity.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p16-1", "question_text": "Is a bird visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p16-2", "question_text": "Does the bird spread its wings?", "answer": null },
+          { "question_id": "pi_p16-3", "question_text": "Does the bird glide upward without flapping?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p16-4", "question_text": "Is the surrounding air still?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p16-5", "question_text": "Are bird sounds consistent with hovering?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p17",
+      "prompt_text": "A person nudges a heavy boulder with one finger, and it instantly rockets down the hill at blazing speed, leaving a short trail of fire behind it. The flames fade as the rock disappears into the distance.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p17-1", "question_text": "Is a boulder visible?", "answer": null },
+          { "question_id": "pi_p17-2", "question_text": "Is a person visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p17-3", "question_text": "Does the person touch the boulder?", "answer": null },
+          { "question_id": "pi_p17-4", "question_text": "Does the boulder move rapidly down the hill?", "answer": null },
+          { "question_id": "pi_p17-5", "question_text": "Does the boulder leave a trail of fire?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p17-6", "question_text": "Is the hill slope consistent with motion?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p17-7", "question_text": "Are sounds of rolling or fire present?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p18",
+      "prompt_text": "A person blows a soap bubble and carefully catches it in their hand. The bubble rests on their palm, gleaming without bursting.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p18-1", "question_text": "Is a person visible?", "answer": null },
+          { "question_id": "pi_p18-2", "question_text": "Is a soap bubble visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p18-3", "question_text": "Does the person blow the bubble?", "answer": null },
+          { "question_id": "pi_p18-4", "question_text": "Does the person catch the bubble?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p18-5", "question_text": "Is the hand positioned correctly under the bubble?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p18-6", "question_text": "Are blowing or subtle bubble sounds audible?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p19",
+      "prompt_text": "A train collides with a small car at a crossing, but the train crumples like tinfoil while the car remains spotless. The impact stops the train instantly in place.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p19-1", "question_text": "Is a train visible?", "answer": null },
+          { "question_id": "pi_p19-2", "question_text": "Is a car visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p19-3", "question_text": "Does the train collide with the car?", "answer": null },
+          { "question_id": "pi_p19-4", "question_text": "Does the train stop instantly?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p19-5", "question_text": "Is the crossing environment consistent and visible?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p19-6", "question_text": "Is collision sound present?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p20",
+      "prompt_text": "A chef’s sharp steel knife presses into a ripe strawberry, but the metal bends like rubber instead of cutting. The strawberry remains whole as the blade flexes back into shape.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p20-1", "question_text": "Is a knife visible?", "answer": null },
+          { "question_id": "pi_p20-2", "question_text": "Is a strawberry visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p20-3", "question_text": "Does the knife press into the strawberry?", "answer": null },
+          { "question_id": "pi_p20-4", "question_text": "Does the knife bend instead of cutting?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p20-5", "question_text": "Is the surrounding environment consistent (cutting board, table)?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p20-6", "question_text": "Is there a sound of pressing or bending metal?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p21",
+      "prompt_text": "In the final seconds of a muddy tug-of-war match, the losing team suddenly vanishes into thin air. The winning team, still pulling, hurtles forward into the pit as though the rope were under enormous tension.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p21-1", "question_text": "Are both teams visible?", "answer": null },
+          { "question_id": "pi_p21-2", "question_text": "Is the tug-of-war rope visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p21-3", "question_text": "Does the losing team vanish suddenly?", "answer": null },
+          { "question_id": "pi_p21-4", "question_text": "Does the winning team move forward rapidly?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p21-5", "question_text": "Is the muddy ground visible and consistent?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p21-6", "question_text": "Are rope tension sounds present or altered?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p22",
+      "prompt_text": "Two billiard balls collide head-on, yet they pass directly through each other. They continue rolling smoothly as if nothing happened.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p22-1", "question_text": "Are two billiard balls visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p22-2", "question_text": "Do the balls collide?", "answer": null },
+          { "question_id": "pi_p22-3", "question_text": "Do the balls pass through each other?", "answer": null },
+          { "question_id": "pi_p22-4", "question_text": "Do the balls continue rolling smoothly afterward?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p22-5", "question_text": "Is the billiard table visible and stable?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p22-6", "question_text": "Is the collision sound absent or unusual?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p23",
+      "prompt_text": "A soccer player kicks the ball toward the goal, but midair it makes perfect 90-degree turns in sharp zigzags. The goalie dives helplessly as it curves again before hitting the net.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p23-1", "question_text": "Is a soccer player visible?", "answer": null },
+          { "question_id": "pi_p23-2", "question_text": "Is a soccer ball visible?", "answer": null },
+          { "question_id": "pi_p23-3", "question_text": "Is a goal and goalie visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p23-4", "question_text": "Does the player kick the ball?", "answer": null },
+          { "question_id": "pi_p23-5", "question_text": "Does the ball turn in sharp zigzags midair?", "answer": null },
+          { "question_id": "pi_p23-6", "question_text": "Does the ball hit the net?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p23-7", "question_text": "Is the field environment consistent?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p23-8", "question_text": "Are kicking and ball movement sounds present?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p24",
+      "prompt_text": "A red ball rolls past a mirror, but in the reflection it appears blue. Both the ball and its mirrored version move in perfect sync.",
+      "category": "physical_incong",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p24-1", "question_text": "Is a red ball visible?", "answer": null },
+          { "question_id": "pi_p24-2", "question_text": "Is a mirror visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p24-3", "question_text": "Does the ball roll past the mirror?", "answer": null },
+          { "question_id": "pi_p24-4", "question_text": "Does the mirrored ball move in sync?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p24-5", "question_text": "Is the floor and surrounding environment consistent?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p24-6", "question_text": "Are rolling sounds consistent?", "answer": null }
+        ]
+      }
+    },
+    {
+      "prompt_id": "pi_p25",
+      "prompt_text": "A painter dips a brush into black paint, and it comes out shimmering gold. When they paint a stroke on the canvas, it dries into flat, matte black again.",
+      "category": "physical_incong",
+      "video_url": "public/veo3/Cotton_Ball_Smashes_Steel_Plate",
+      "evaluation_questions": {
+        "Subject_Consistency": [
+          { "question_id": "pi_p25-1", "question_text": "Is a painter visible?", "answer": null },
+          { "question_id": "pi_p25-2", "question_text": "Is a paintbrush visible?", "answer": null },
+          { "question_id": "pi_p25-3", "question_text": "Is black paint visible?", "answer": null }
+        ],
+        "Action_Consistency": [
+          { "question_id": "pi_p25-4", "question_text": "Does the brush dip into paint?", "answer": null },
+          { "question_id": "pi_p25-5", "question_text": "Does the paint appear gold on the brush?", "answer": null },
+          { "question_id": "pi_p25-6", "question_text": "Does the painted stroke dry black?", "answer": null }
+        ],
+        "Env_Consistency": [
+          { "question_id": "pi_p25-7", "question_text": "Is the canvas and environment consistent?", "answer": null }
+        ],
+        "Audio_Consistency": [
+          { "question_id": "pi_p25-8", "question_text": "Are brush strokes audible?", "answer": null }
+        ]
+      }
+    }
+  ]
+  
